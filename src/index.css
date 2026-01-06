@@ -1,0 +1,12 @@
+.App{
+  text-align: center;
+  font-size: 24px;
+  margin-top: 20px;
+}
+.otp{
+  width: 40px;
+  height: 40px;
+  font-size: 24px;
+  text-align: center;
+  margin: 0 5px;
+}
